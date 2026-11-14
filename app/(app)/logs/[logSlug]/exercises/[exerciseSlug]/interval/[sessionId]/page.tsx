@@ -71,7 +71,7 @@ export default async function IntervalSessionPage({
 
   return (
     <main className="page">
-      <BackLink href={exercisePath}>Interval session</BackLink>
+      <BackLink href={exercisePath}>{session.exercise.title} session</BackLink>
       <section className="page-header compact-header">
         <h1>{formatSessionDate(session.performedAt)}</h1>
         <div className="actions">
